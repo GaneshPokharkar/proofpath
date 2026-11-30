@@ -12,12 +12,12 @@ dependencies = [
     "pgvector==0.5.1",
     "alembic==1.20.1",
     "pydantic-settings==2.16.3",
-    "httpx==0.28.1",
+    "httpx==0.29.0",
     "fastembed==0.9.1",
     "beautifulsoup4==4.15.0",
-    "PyYAML==6.0.3",
-    "anthropic==2.11.0",
-    "pypdf==7.1.1",
+    "PyYAML==6.0.4",
+    "anthropic==2.14.0",
+    "pypdf==7.2.0",
     "python-multipart==0.0.34",
 ]
 
