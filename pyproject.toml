@@ -5,20 +5,20 @@ description = "AI job-search agent with hybrid semantic search over live job pos
 requires-python = ">=3.12"
 # Keep in sync with requirements.txt (Vercel installs from this list).
 dependencies = [
-    "fastapi==0.165.0",
-    "uvicorn[standard]==0.54.0",
-    "SQLAlchemy==2.1.9",
-    "psycopg[binary]==3.3.9",
+    "fastapi==0.168.3",
+    "uvicorn[standard]==0.58.0",
+    "SQLAlchemy==2.1.10",
+    "psycopg[binary]==3.3.10",
     "pgvector==0.5.1",
     "alembic==1.20.1",
-    "pydantic-settings==2.16.3",
-    "httpx==0.28.1",
-    "fastembed==0.9.1",
+    "pydantic-settings==2.16.4",
+    "httpx==0.29.0",
+    "fastembed==0.10.0",
     "beautifulsoup4==4.15.0",
-    "PyYAML==6.0.3",
-    "anthropic==2.11.0",
-    "pypdf==7.1.1",
-    "python-multipart==0.0.34",
+    "PyYAML==6.0.5",
+    "anthropic==2.22.0",
+    "pypdf==7.4.1",
+    "python-multipart==0.0.36",
 ]
 
 [tool.ruff]
